@@ -1,0 +1,11 @@
+* Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
+Facicon sai lisatud all in one favicon abil.
+
+* Saidil on saidikaart XML kujul (ingl sitemap).
+Sitemapi näeb siin: https://johanreili.me/sitemap.xml
+
+* Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
+Saidil on https, lehele saab ligi: https://johanreili.me
+
+* Saidile on lisatud Google Analytics või alternatiiv.
+![](https://johanreili.files.wordpress.com/2017/10/analyt.jpg?w=1000)
