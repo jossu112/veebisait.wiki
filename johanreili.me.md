@@ -21,3 +21,8 @@
 6. Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
 * See sai teostatud "Instagram feed" plugina abil
 --------------------------------
+
+7. Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
+* Installeerides sai külge pandud phpmyadmin andmebaas.
+
+--------------------------------
