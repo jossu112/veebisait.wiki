@@ -41,3 +41,8 @@
 --------------------------------
 11. Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms. Post Type on ise loodud, mitte ei ole valmislahendus. Post Type’i ja sellele kohase vaate loomiseks võib kasutada mingisugust lisateeki. E-poe puhul on tootel eriväli nt kaunisus, mehelikkus, naiselikkus (1-10) vms.
 * Plugina "_Gwolle Guestbook_" saavad kliendid meid tutvustaval lehel omalt poolt arvustusi lisada.
+
+--------------------------------
+12. Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).
+* Google analytics jooksutab A/B testi.
+![](http://tinypic.com/r/2ed5ftf/9)
