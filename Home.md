@@ -1,1 +1,1 @@
-Veebisaidi arendus ja haldus 
+Veebisaidi arendus ja haldus projekt. Autorid: Johan Reili ja Alari Verev
