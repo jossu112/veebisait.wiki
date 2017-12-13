@@ -9,3 +9,7 @@ Saidil on https, lehele saab ligi: https://johanreili.me
 
 * Saidile on lisatud Google Analytics või alternatiiv.
 ![](https://johanreili.files.wordpress.com/2017/10/analyt.jpg?w=1000)
+
+* Saidil on töötav otsing.
+Otsingu sai lisada lehel oleva teema "naturelle" widgetite hulgast
+
