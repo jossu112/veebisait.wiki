@@ -1,5 +1,5 @@
 1. Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
-* Facicon sai lisatud all in one favicon abil.
+* Facicon sai lisatud "_All in one favicon_" abil.
 --------------------------------
 
 2. Saidil on saidikaart XML kujul (ingl sitemap).
