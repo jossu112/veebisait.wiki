@@ -1,17 +1,17 @@
 * Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
-Facicon sai lisatud all in one favicon abil.
+-Facicon sai lisatud all in one favicon abil.
 
 * Saidil on saidikaart XML kujul (ingl sitemap).
-Sitemapi näeb siin: https://johanreili.me/sitemap.xml
+-Sitemapi näeb siin: https://johanreili.me/sitemap.xml
 
 * Saidil on HTTPS ja kasutakse muid turvalisuse norme (nt admin kataloogile on ligipääs keelatud).
-Saidil on https, lehele saab ligi: https://johanreili.me
+-Saidil on https, lehele saab ligi: https://johanreili.me
 
 * Saidile on lisatud Google Analytics või alternatiiv.
 ![](https://johanreili.files.wordpress.com/2017/10/analyt.jpg?w=1000)
 
 * Saidil on töötav otsing.
-Otsingu sai lisada lehel oleva teema "naturelle" widgetite hulgast
+-Otsingu sai lisada lehel oleva teema "naturelle" widgetite hulgast
 
 * Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
-See sai teostatud "Instagram feed" plugina abil
+-See sai teostatud "Instagram feed" plugina abil
