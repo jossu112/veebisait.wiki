@@ -1,4 +1,4 @@
-* Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
+1. Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
 * Facicon sai lisatud all in one favicon abil.
 --------------------------------
 
