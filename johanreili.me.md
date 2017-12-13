@@ -15,11 +15,11 @@
 --------------------------------
 
 5. Saidil on töötav otsing.
-* Otsingu sai lisada lehel oleva teema "naturelle" widgetite hulgast
+* Otsingu sai lisada lehel oleva teema "_naturelle_" widgetite hulgast.
 --------------------------------
 
 6. Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
-* See sai teostatud "Instagram feed" plugina abil
+* See sai teostatud "_Instagram feed_" plugina abil.
 --------------------------------
 
 7. Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
@@ -35,3 +35,5 @@
 * Kontaktidesse on lisatud reCaptcha mis takistab bot-idel spämmi saatmist.
 
 --------------------------------
+10. Saidil on galerii (piltide vahetus töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
+* Galerii lisasin "_Photo Gallery_" pluginaga, töötab ilusti ka mobiilsel seadmel.
