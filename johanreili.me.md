@@ -1,5 +1,6 @@
 * Saidil on genereeritud sobivad favicon’id (realfavicongenerator.net).
---* Facicon sai lisatud all in one favicon abil.
+* Facicon sai lisatud all in one favicon abil.
+--------------------------------
 
 * Saidil on saidikaart XML kujul (ingl sitemap).
 -Sitemapi näeb siin: https://johanreili.me/sitemap.xml
