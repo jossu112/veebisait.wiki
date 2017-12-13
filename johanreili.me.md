@@ -13,3 +13,5 @@ Saidil on https, lehele saab ligi: https://johanreili.me
 * Saidil on töötav otsing.
 Otsingu sai lisada lehel oleva teema "naturelle" widgetite hulgast
 
+* Saidil on vähemalt ühe sotsiaalvõrgustiku (Twitter, Instagram, Facebook) postituste voog.
+See sai teostatud "Instagram feed" plugina abil
