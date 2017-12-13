@@ -37,3 +37,7 @@
 --------------------------------
 10. Saidil on galerii (piltide vahetus töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
 * Galerii lisasin "_Photo Gallery_" pluginaga, töötab ilusti ka mobiilsel seadmel.
+
+--------------------------------
+11. Saidil on kasutusel oma Post Type nt sündmus/arvustus/vms ja on olemas vastav vaade nt /uritused vms. Post Type on ise loodud, mitte ei ole valmislahendus. Post Type’i ja sellele kohase vaate loomiseks võib kasutada mingisugust lisateeki. E-poe puhul on tootel eriväli nt kaunisus, mehelikkus, naiselikkus (1-10) vms.
+* Plugina "_Gwolle Guestbook_" saavad kliendid meid tutvustaval lehel omalt poolt arvustusi lisada.
