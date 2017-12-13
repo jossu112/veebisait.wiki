@@ -24,5 +24,6 @@
 
 7. Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
 * Installeerides sai külge pandud phpmyadmin andmebaas.
+* Lisaks on back-up lokaalses arvutis.
 
 --------------------------------
