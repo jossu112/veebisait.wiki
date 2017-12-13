@@ -27,3 +27,11 @@
 * Lisaks on back-up lokaalses arvutis.
 
 --------------------------------
+8. Saidil on töötav RSS viide.
+* Lehe footerisse on lisatud rss viide mis loeb delfi uudiseid. Ehk tuleb ka midagi teemakohast!
+
+--------------------------------
+9. Saidil on kontaktivorm, mis kasutab spämmitõrjeks reCAPTCHA‘t või muud alternatiivi.
+* Kontaktidesse on lisatud reCaptcha mis takistab bot-idel spämmi saatmist.
+
+--------------------------------
