@@ -45,4 +45,4 @@
 --------------------------------
 12. Saidil on üles ühe lehe või selle osa ulatuses A-B testimine (nt Google Analytcs’i kaudu) (näiteks kontaktivorm erinevate väljadega).
 * Google analytics jooksutab A/B testi.
-![](http://tinypic.com/r/2ed5ftf/9)
+![](http://oi65.tinypic.com/2ed5ftf.jpg)
