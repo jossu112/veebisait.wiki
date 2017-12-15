@@ -23,8 +23,8 @@
 --------------------------------
 
 7. Saidil on lahendatud varundamine väljaspool serverit (andmebaas ja failid).
-* Installeerides sai külge pandud phpmyadmin andmebaas.
-* Lisaks on back-up lokaalses arvutis.
+* Pluginaga "_UpDraftPlus_" varundasime andmebaasi ja failid enda valitud google drive kontole.
+![](https://scontent-arn2-1.xx.fbcdn.net/v/t34.0-12/25105515_1897401473623010_1110335956_n.png?oh=551338ec6c0723f09706f4a4583a0c79&oe=5A360E28)
 
 --------------------------------
 8. Saidil on töötav RSS viide.
